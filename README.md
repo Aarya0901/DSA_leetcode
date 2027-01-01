@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Aarya0901/DSA_leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aarya0901/DSA_leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Aarya0901/DSA_leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Aarya0901/DSA_leetcode/tree/master/0278-first-bad-version) |
 ## Number Theory
 |  |
 | ------- |
@@ -299,4 +300,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Aarya0901/DSA_leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Aarya0901/DSA_leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Aarya0901/DSA_leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
